@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Журнал</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">Минимал</div>
+            <ul class="nav-links">
+                <li><a href="/">Главная</a></li>
+                <li><a href="/products">Товары</a></li>
+                <li><a href="/posts" class="active">Журнал</a></li>
+                <li><a href="/slow">Тест</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1 class="page-title">Журнал</h1>
+        <p class="page-subtitle">Вдумчивые статьи и перспективы о дизайне, технологиях и минимализме</p>
+
+        <div id="postsContainer">
+            <div class="loading">
+                <div class="spinner"></div>
+                <p>Загружаем статьи</p>
+            </div>
+        </div>
+
+        <div id="postsPagination" class="pagination"></div>
+    </div>
+
+    <script src="/js/posts.js"></script>
+</body>
+</html>

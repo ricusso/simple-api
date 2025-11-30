@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Товары</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">Минимал</div>
+            <ul class="nav-links">
+                <li><a href="/">Главная</a></li>
+                <li><a href="/products" class="active">Товары</a></li>
+                <li><a href="/posts">Журнал</a></li>
+                <li><a href="/slow">Тест</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1 class="page-title">Коллекция товаров</h1>
+        <p class="page-subtitle">Тщательно отобранная подборка минималистичных товаров для современной жизни</p>
+        
+        <div class="filter-section">
+            <div class="filter-grid">
+                <div class="form-group">
+                    <label for="fields">Отображаемые поля</label>
+                    <select id="fields" class="form-control" multiple>
+                        <option value="id">ID</option>
+                        <option value="name" selected>Название</option>
+                        <option value="price" selected>Цена</option>
+                        <option value="category" selected>Категория</option>
+                        <option value="description">Описание</option>
+                        <option value="inStock">Наличие</option>
+                        <option value="rating">Рейтинг</option>
+                        <option value="reviews">Отзывы</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="limit">Товаров на странице</label>
+                    <select id="limit" class="form-control">
+                        <option value="6">6</option>
+                        <option value="12" selected>12</option>
+                        <option value="24">24</option>
+                        <option value="48">48</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <button id="applyFilters" class="btn btn-primary">Применить фильтры</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="productsContainer" class="products-grid">
+            <div class="loading">
+                <div class="spinner"></div>
+                <p>Загружаем товары</p>
+            </div>
+        </div>
+
+        <div id="pagination" class="pagination"></div>
+    </div>
+
+    <script src="/js/products.js"></script>
+</body>
+</html>
